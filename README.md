@@ -1,3 +1,7 @@
+<p align="center">
+<img src="./screenshots/HabitFlow-Capa.png" alt="Capa do HabitFlow" width="100%">
+<p>
+
 # HabitFlow — Organize sua rotina no seu ritmo
 
 **Protótipo acadêmico desenvolvido com HTML5 e CSS3.**
