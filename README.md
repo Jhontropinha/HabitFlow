@@ -10,6 +10,10 @@
 
 O **HabitFlow** é um protótipo de site para organização de hábitos e visualização de metas. Sua proposta é ajudar as pessoas a planejar atividades do dia a dia de forma simples, com uma interface clara e adaptável a diferentes rotinas.
 
+## Vídeo de apresentação
+
+https://github.com/user-attachments/assets/5905b6c8-92d3-4bc7-a0f8-9482615072d0
+
 ## Qual problema o projeto pretende resolver?
 
 Nem todos os dias temos a mesma quantidade de tempo ou energia. Manter exatamente a mesma rotina pode dificultar a constância. Por isso, o HabitFlow apresenta o conceito de **Modo Adaptativo**: a pessoa pode visualizar uma rotina **Leve**, **Normal** ou **Intensa**, conforme seu ritmo do dia.
